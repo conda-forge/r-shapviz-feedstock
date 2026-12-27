@@ -3,7 +3,7 @@
 
 package:
   name: r-shapviz
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d8f09c7acdc0e08c08c8464ae8d7495a7cb2244a00be4c55331c90c21f7d8f9b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
